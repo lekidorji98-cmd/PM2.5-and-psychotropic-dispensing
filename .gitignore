@@ -1,0 +1,34 @@
+
+# Restricted and raw research data
+01_Raw Data/
+data/
+raw_data/
+restricted_data/
+CAR_PM/
+AIHW/
+ABS_Population/
+working_data/
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.nc
+*.tif
+*.tiff
+*.rds
+*.RData
+*.rda
+
+# RStudio temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
